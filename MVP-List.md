@@ -30,3 +30,24 @@ Spots search (by location & availability) & Google Maps on search
 Reviews
 Bonus: Messaging
 Bonus: User/host profiles
+
+
+
+## Spots
+### View Spots
+* As a logged in user, I want to be able to.....
+### Create Spots
+### Update Spots
+### Delete Spots
+
+## Bookings
+### View Bookings
+### Create Bookings
+### Update Bookings
+### Delete Bookings
+
+## Reviews
+### View Reviews
+### Create Reviews
+### Update Bookings
+### Delete Reviews
