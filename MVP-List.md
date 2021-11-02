@@ -1,19 +1,18 @@
 # MVP List
 
 ## 1. New account creation, log in, log out, and guest/demo login
-
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site. (guest demo login)
 * Users can't use certain features without logging in.
-* Logged in users are directed to their profile page which displays their homepage based on their likes/interests.
-* Logged out users are directed to a page displaying several recent questions.
 
 ## 2. Spots(listing)
-* Users can see list of postings in homepage, aws
-* google map
+* Logged in users can create new spots.
+* Logged in users can edit and delete their own spots.
+* All users can view spots on the homepage.
 
 ## 3. Bookings
-* Users can book a spot within the available date.
+* Logged in users can book a spot within the available date(not black out date).
+* 
 
 ## 4. Spots search (by location & availability) & Google Maps on search
 * User can search spots on every page
