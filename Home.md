@@ -5,7 +5,7 @@ Airbnb, a Airbnb clone, is a............
 ## [Feature List](https://github.com/wylin94/AAw19d1-AirBnb-Clone/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria](https://github.com/NJSim/Quora_Clone/wiki/User-Stories)
+## [User Stories and Acceptance Criteria](https://github.com/wylin94/AAw19d1-AirBnb-Clone/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema]()
