@@ -41,16 +41,16 @@
   * When I'm on the '/' page: 
     * I can view all of the spots I have hosted through the 'host/my posts' dropdown from profile.
 
-### Create/update/delete Spots
-* As a logged in user, I want to be able to create new spots.
-  * While on host/my posts page
-    * I can create/update/delete spots
+
 
 ## Bookings
 ### View Bookings
-### Create Bookings
-### Update Bookings
-### Delete Bookings
+* As a logged in user, I want to be able to view all my bookings through the 'host/reservations' dropdown from profile.
+
+### Create/update/delete Spots
+* As a logged in user, I want to be able to create new bookings.
+  * While on reservations/bookings page
+    * I can create/update/delete bookings
 
 ## Reviews
 ### View Reviews
