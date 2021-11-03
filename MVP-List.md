@@ -25,5 +25,7 @@
 * Users can give reviews to spots they have stayed 
 * user can edit and delete their own reviews.
 
-Bonus: Messaging
-Bonus: User/host profiles
+
+## 6. Bonus
+* Messaging
+* User/host profiles
