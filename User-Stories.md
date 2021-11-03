@@ -62,60 +62,17 @@
     * I can create/update/delete reviews
 
 
-
-
-
-
-
-
-
-## Questions
-
-### Create Questions
-* As a logged in user, I want to be able to post new questions.
-  * While on any page of the site: 
-    * I can find the "Add question" button on the top right end of the navigation bar.
-    * I can click on the "Add question" button and it will take me to the `/new-question` page, where a modal will show up with a field to enter my question.
-    * BONUS: While entering my question, a dropdown will show below the questions field to suggest similar questions.
-
-### Update Questions
-* As a logged in user, I want to be able to edit my posted questions.
-  * When I'm on the '/' page, I can update my posted questions through the 'my questions' button.
-
-### Delete Questions
-* As a logged in user, I want to be able to delete my questions.
-  * When I'm on the `/` page, I can delete questions through the 'my questions' button.
-
-### View All Questions
-* As a logged in user, I want to be able to view all my questions.
-  * When I'm on the '/' page: 
-    * I can view all of the questions I have asked through the 'my questions' button
-
-## Answers
-
-### Create Answers
-* As a logged in user, I want to be able to post new answer.
-  * When I'm on the `/questions/:questionId` page: 
-    * I can write and submit a new answer to the specified question.
-
-### Update Answers
-* As a logged in user, I want to be able to update my answers,
-  * When I'm on the '/' page, I can update my posted answers through the 'my answers' button.
-
-### Delete Answers
-* As a logged in user, I want to be able to delete my answers.
-  * When I'm on the `/` page:
-    * I can delete answers through the 'my answers' button.
-
-### View all Answers
-* As a logged in user, I want to be able to view all my answers.
-  * When I'm on the '/' page: 
-    * I can view all of the answers I have posted through the 'my answers' button
-
 ## Search
 
-### Search Questions
-* As an unregistered and unauthorized user, I want to be able to search questions.
+### Search Spots
+* As an unregistered and unauthorized user, I want to be able to search spots.
   * While on any page of the site:
-    * I can find a search box on the navigation bar to enter my question, and the search bar will be able to provide me a list of suggested questions.
-      * So I can easily find the relevant questions.
+    * I can find a search box on the navigation bar to search the spots based on location, dates, and number of guests. And the search bar will be able to provide me a list of suggested spots.
+      * So I can easily find the relevant spots.
+
+## Bonus: Profile
+
+## Bonus: Messaging
+
+
+
