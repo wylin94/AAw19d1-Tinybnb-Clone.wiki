@@ -16,5 +16,3 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 ## [Frontend Routes]()
 Routes that return an HTML page that the user can interact with
-
-![spongebob](https://m.media-amazon.com/images/M/MV5BNDUwNjBkMmUtZjM2My00NmM4LTlmOWQtNWE5YTdmN2Y2MTgxXkEyXkFqcGdeQXRyYW5zY29kZS13b3JrZmxvdw@@._V1_QL75_UX500_CR0,0,500,281_.jpg)
