@@ -54,9 +54,12 @@
 
 ## Reviews
 ### View Reviews
+* All guests can see reviews on each spot page
+
 ### Create Reviews
-### Update Bookings
-### Delete Reviews
+* As a logged in user, I want to be able to create new reviews on each spot page.
+  * While on each spot page
+    * I can create/update/delete reviews
 
 
 
