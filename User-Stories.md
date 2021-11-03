@@ -35,10 +35,16 @@
 
 ## Spots
 ### View Spots
-* As a logged in user, I want to be able to.....
-### Create Spots
-### Update Spots
-### Delete Spots
+* As a guest, I want to be able to view all spots on '/' page by location/cities.
+
+* As a logged in user, I want to be able to view all my spots.
+  * When I'm on the '/' page: 
+    * I can view all of the spots I have hosted through the 'host/my posts' dropdown from profile.
+
+### Create/update/delete Spots
+* As a logged in user, I want to be able to create new spots.
+  * While on host/my posts page
+    * I can create/update/delete spots
 
 ## Bookings
 ### View Bookings
