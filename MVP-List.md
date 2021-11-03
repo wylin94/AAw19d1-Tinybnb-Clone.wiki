@@ -11,21 +11,19 @@
 * All users can view spots on the homepage.
 
 ## 3. Bookings
+* Logged in users can view their bookings.
 * Logged in users can book a spot within the available date(not black out date).
-* 
+* Logged in users can edit and delete their own bookings.
 
 ## 4. Spots search (by location & availability) & Google Maps on search
-* User can search spots on every page
+* User can search spots on every page.
+* User can search by location, name of tiny house, search by check in/check out date, number of guests.
 
 ## 5. Reviews(for verified users who have stayed) 
-* Users can give reviews to spots 
+* Demo user has the ability to write review on all spots(for demo purpose).
+* All users can view reviews.
+* Users can give reviews to spots they have stayed 
+* user can edit and delete their own reviews.
 
-
-
-
-Spots
-Bookings
-Spots search (by location & availability) & Google Maps on search
-Reviews
 Bonus: Messaging
 Bonus: User/host profiles
