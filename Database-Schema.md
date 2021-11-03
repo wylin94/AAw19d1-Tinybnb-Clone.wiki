@@ -1,4 +1,4 @@
-## `users`
+## `Users`
 | column name     | data type     | details              |
 | --------------- | ------------- | -------------        |
 | id              | int           | pk, not null, unique |
@@ -9,7 +9,7 @@
 | created_at      | timestamp     | not null             |
 | updated_at      | timestamp     | not null             |
 
-## `spots`
+## `Spots`
 | column name | data type    | details              |
 | ----------- | ------------ | -------------------- |
 | id          | int          | pk, not null, unique |
@@ -25,11 +25,32 @@
 | created_at  | timestamp    | not null             |
 | updated_at  | timestamp    | not null             |
 
-## `images`
+## `Images`
 | column name | data type    | details              |
 | ----------- | ------------ | -------------------- |
 | id          | int          | pk, not null, unique |
 | spotId      | int          | not null             |
 | url         | text         | not null             |
+| created_at  | timestamp    | not null             |
+| updated_at  | timestamp    | not null             |
+
+## `Bookings`
+| column name | data type    | details              |
+| ----------- | ------------ | -------------------- |
+| id          | int          | pk, not null, unique |
+| spotId      | int          | not null             |
+| userId      | int          | not null             |
+| startDate   | datetime     | not null             |
+| endDate     | datetime     | not null             |
+| created_at  | timestamp    | not null             |
+| updated_at  | timestamp    | not null             |
+
+## `Reviews`
+| column name | data type    | details              |
+| ----------- | ------------ | -------------------- |
+| id          | int          | pk, not null, unique |
+| spotId      | int          | not null             |
+| userId      | int          | not null             |
+| review      | text         | not null             |
 | created_at  | timestamp    | not null             |
 | updated_at  | timestamp    | not null             |
