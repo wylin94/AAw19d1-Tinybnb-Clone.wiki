@@ -14,54 +14,29 @@ This page displays a sign up form
 
 ## `/`
 ### Home page
-This page displays the most recent questions and answers
- - unauthorized user have/can:
+This page displays the spots by location/cities
+ - guest user have/can:
    - navigation bar: login/signup button, search bar
  - logged in user have/can:
-   - navigation bar: add question and logout buttons, search bar
-   - upvote the questions on this page. 
-   - menu on the left includes: My questions, My answers buttons.
+   - navigation bar: profile button(host/reservation/logout), search bar
+   - footer: developers info(linkedIn/github)
 * `GET/`
 
-## `/add-question`
-### Add question page
-This page displays a form with which a logged in user can craft a new question, as well as 
-* `GET /add-question`
-* `POST /add-question`
+## `/my-spots`
+### View user spots
+This page displays all the spots user created
+* `GET /my-spots/`
+(modal within /my-spots page to edit and delete spot)
 
-## `/my-questions`
-### My questions page
-This page displays the most recent questions posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
-* `GET/my-questions`
+## `/my-reservations`
+### View user reservations
+this page display all the user reservations
+* `GET /my-reservations`
+(modal within /my-reservations page to edit and delete reservation)
 
-##  `/questions/:questionId`
-### Edit question page
-This page display a form where you can edit question.
-* `GET/questions/:questionId/edit`    
-* `POST/questions/:questionId/edit`
+## `/spots/spotId
+### Individual spot page
+This page display a single spot with reviews and the booking function
+* `GET /spots/spotId`
 
-##  `/questions/:questionId`
-### Delete question page
-This page display a confirmation page to delete the question.
-* `POST/questions/:questionId/delete`
-
-##  `/questions/:questionId`
-### Individual question page
-This page displays the question clicked by logged in user or non-logged in user, as well as a navigation bar.
-* `GET/questions/:questionId`
-
-##  `/my-answers`
-### My answers page
-This page displays the most recent answers posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
-* `GET/my-answers`
-
-##  `/answers/:answerId`
-### Edit answer page
-This page display a form where you can edit answer.
-* `GET/answers/:answerId/edit`
-* `POST/answers/:answerId/edit`
-
-##  `/answers/:answerId`
-### Delete answer page
-This page display a confirmation page to delete the answer.
-* `POST/answers/:answerId/delete`
+Search
