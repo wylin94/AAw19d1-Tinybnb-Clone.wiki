@@ -34,9 +34,9 @@ this page display all the user reservations
 * `GET /my-reservations`
 (modal within /my-reservations page to edit and delete reservation)
 
-## `/spots/spotId
+## `/spots/spotId`
 ### Individual spot page
 This page display a single spot with reviews and the booking function
 * `GET /spots/spotId`
 
-Search
+## Search
