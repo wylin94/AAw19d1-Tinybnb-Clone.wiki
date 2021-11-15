@@ -1,4 +1,4 @@
-# Welcome to the Airbnb wiki!
+# Welcome to the Tinybnb wiki!
 
 Tinybnb, a Airbnb clone.
 
